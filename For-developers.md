@@ -1,5 +1,3 @@
-# For developers
-
 ## CLI & IO
 
 Primary intention of `Main` class in Schema Guru is to take entered subcommand, create corresponding subcommand object and pass control to it.
